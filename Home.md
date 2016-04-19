@@ -1,1 +1,1 @@
-This is the home page.
+This is the Wiki for the CFSJ Open311 Gateway project.
